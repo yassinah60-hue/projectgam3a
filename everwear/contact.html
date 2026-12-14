@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Everwear</title>
+  <link rel="icon" href="images/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@600;700&family=DM+Sans:wght@400;600&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body data-page="contact">
+  <header id="site-header"></header>
+  <main>
+    <section class="section narrow">
+      <h1>Contact us</h1>
+      <p>Need help with sizing, an order or a return? Send us a message and we will reply within one working day.</p>
+      <form id="contact-form" novalidate>
+        <label for="c-name">Name</label>
+        <input id="c-name" type="text">
+        <small class="error" id="c-name-error"></small>
+        <label for="c-email">Email</label>
+        <input id="c-email" type="email">
+        <small class="error" id="c-email-error"></small>
+        <label for="c-message">Message</label>
+        <textarea id="c-message" rows="5"></textarea>
+        <small class="error" id="c-message-error"></small>
+        <button class="btn" type="submit">Send message</button>
+      </form>
+      <div id="contact-success" class="success" hidden></div>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <div id="toast" class="toast" role="status"></div>
+</body>
+</html>

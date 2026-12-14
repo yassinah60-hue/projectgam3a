@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cart | Everwear</title>
+  <link rel="icon" href="images/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@600;700&family=DM+Sans:wght@400;600&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body data-page="cart">
+  <header id="site-header"></header>
+  <main>
+    <section class="section">
+      <h1>Your cart</h1>
+      <div id="cart-empty" hidden>
+        <p>Your cart is empty.</p>
+        <a class="btn" href="shop.html">Browse clothing</a>
+      </div>
+      <div class="cart-layout" id="cart-content">
+        <div id="cart-items"></div>
+        <aside class="summary">
+          <h2>Order summary</h2>
+          <p class="row"><span>Subtotal</span><span id="subtotal"></span></p>
+          <p class="row"><span>Shipping</span><span id="shipping"></span></p>
+          <p class="row total"><span>Total</span><span id="total"></span></p>
+          <form id="checkout-form" novalidate>
+            <label for="name">Full name</label>
+            <input id="name" type="text" autocomplete="name">
+            <small class="error" id="name-error"></small>
+            <label for="email">Email</label>
+            <input id="email" type="email" autocomplete="email">
+            <small class="error" id="email-error"></small>
+            <label for="address">Delivery address</label>
+            <textarea id="address" rows="3"></textarea>
+            <small class="error" id="address-error"></small>
+            <button class="btn full" type="submit">Place order</button>
+          </form>
+        </aside>
+      </div>
+      <div id="order-success" class="success" hidden></div>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <div id="toast" class="toast" role="status"></div>
+</body>
+</html>
